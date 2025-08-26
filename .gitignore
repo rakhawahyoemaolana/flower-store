@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (jika pakai npm)
+node_modules/
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Build / dist (kalau ada proses build)
+dist/
